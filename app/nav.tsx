@@ -11,7 +11,6 @@ const items: NavItem[] = [
   { label: "Home", href: "/", external: false },
   { label: "Bio", href: "/bio", external: false },
   { label: "Instagram", href: siteConfig.links.instagram, external: true },
-  { label: "Bidstitch", href: siteConfig.links.bidstitch, external: true },
   { label: "Substack", href: siteConfig.links.substack, external: true },
   { label: "Follow", href: "/follow", external: false },
   { label: "Contact", href: `mailto:${siteConfig.email}`, external: true },
@@ -22,7 +21,7 @@ const cellClass =
 
 export default function Nav() {
   return (
-    <nav className="grid w-full grid-cols-2 sm:grid-cols-4 lg:grid-cols-7">
+    <nav className="grid w-full grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
       {items.map((item, i) => {
         const isLastOddOnMobile = i === items.length - 1 && items.length % 2 === 1;
         const className = `${cellClass}${isLastOddOnMobile ? " col-span-2 sm:col-span-1" : ""}`;

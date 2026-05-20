@@ -10,8 +10,7 @@ export const siteConfig = {
 
   
   links: {
-    instagram: "https://instagram.com/", 
-    bidstitch: "https://www.instagram.com/bidstitch", 
-    substack: "https://lundonattisha.substack.com", 
+    instagram: "https://www.instagram.com/bidstitch",
+    substack: "https://lundonattisha.substack.com",
   },
 };
