@@ -23,23 +23,25 @@ const cellClass =
 export default function Nav() {
   return (
     <nav className="grid w-full grid-cols-2 sm:grid-cols-4 lg:grid-cols-7">
-      {items.map((item) =>
-        item.external ? (
+      {items.map((item, i) => {
+        const isLastOddOnMobile = i === items.length - 1 && items.length % 2 === 1;
+        const className = `${cellClass}${isLastOddOnMobile ? " col-span-2 sm:col-span-1" : ""}`;
+        return item.external ? (
           <a
             key={item.label}
             href={item.href}
             target="_blank"
             rel="noopener noreferrer"
-            className={cellClass}
+            className={className}
           >
             {item.label}
           </a>
         ) : (
-          <Link key={item.label} href={item.href} className={cellClass}>
+          <Link key={item.label} href={item.href} className={className}>
             {item.label}
           </Link>
-        )
-      )}
+        );
+      })}
     </nav>
   );
 }
